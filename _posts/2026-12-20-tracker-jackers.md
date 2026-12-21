@@ -7,7 +7,7 @@ medium: essay
 img: ""
 ---
 
-*Originally written sometime in 2025.*
+*Originally written for close friends sometime in 2025.*
 
 I don’t express pain. Of course, I complain on a near daily basis, indulging in the semi-ironic whinging about my job, getting laid, killing myself, and dying in the climate wars that’s become the staple of my generation. But real pain? The kind that you truly feel, that actually hurts? I have never voluntarily expressed it in my life. 
 
@@ -54,21 +54,21 @@ The paragraph might be adapted:
 
 > In the quiet that follows, I try to imagine not being able to tell illusion from reality. Not knowing if my mother or father loved me. If anyone did. If the person across the heater would notice if I died. With very little effort, my life rapidly morphs into a nightmare.
 
-Certainty inversion—“the red zone”—is life in the aftermath of childhood trauma. 
+This impossible, inverted place, this dream turned nightmare--is where I have spent my whole life. 
 
 If we invert the statement “There are people who want me to live” to “There is no one who wants me to live,” then we have arrived at my reality. 
 
 That other human beings would not help you if you were being attacked, abused, or if you were in severe physical distress. That if you were in a car crash you would have no one to call. That if you were hospitalized no one would come. That if you died no one would notice. That you are finally, and completely, alone.
 
-I recognize that is in no way a rational thought. But that’s precisely it, isn’t it? 
+I recognize that these are not, strictly, rational thoughts. But that’s precisely it, isn’t it? 
 
-I do not experience these as thoughts, I experience them as a **certainties.** This is a fear that was programmed so early into childhood, that I can’t even begin to imagine myself without it. 
+I do not experience these as thoughts, I experience them as a **certainties.** This is a fear that was "hi-jacked" into me so early into childhood, that I can’t even begin to fathom myself without it. My eyes are brown, my hair is black, no one would notice if I died. 
 
-I do not actually spend much time thinking about this pain. I don’t have a 24/7 broadcast of horrid thoughts about I don’t matter, other human beings have abandoned to me, etc, etc—I have a job and I’m not 15. I don’t think about it, because I don’t need to.
+I don't actually spend much time thinking about this pain (outside of thinkpieces like these). There is no 24/7 internal monologue of 'I don’t matter, other human beings have abandoned to me, etc, etc'—I work full time, I wouldn't even have the energy for that kind of self-obsession. I don’t think about it, because I don’t need to.
 
-People with families do not spend all of their time consciously reminding themselves that their mothers love them—it is so inherently true that it no longer warrants observation. Same with the sky. We don’t spend our days thinking, the sky is blue, we simply step outside our doors, and there it is—blue. As it always has been, and (we hope) always will be. 
+The loved do not spend all of their time consciously reminding themselves that their mothers love them—it is so inherently true that it no longer warrants observation. Same with the sky. We don’t spend our days thinking, the sky is blue, we simply step outside our doors, and there it is—**blue.** As it always has been, and (we hope) always will be. 
 
-I think, if you can do the thought exercise and invert the certainty. And genuinely try to imagine what it’d be like to know, way down to your lizard hindbrain, that other human beings did not care about your survival—if you knew it the way you now know the opposite—and what would it be like to show up to work and make small talk and ride the bus anyway—if you let that particular fear play out as a baseline—I think a sense of my daily life would emerge. 
+I think, if you can do the thought exercise and invert the certainty. And genuinely try to imagine what it’d be like to know, in your lizard hindbrain & bloody, beating heart, that other human beings, even those closest to you, did not care whether you survived. If you knew it the way you now know the opposite—and what would it be like to show up to work and make small talk and ride the bus anyway—if you let that particular fear play out as a baseline—I think a sense of my daily life would emerge. 
 
 
 
