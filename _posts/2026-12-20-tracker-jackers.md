@@ -54,8 +54,6 @@ The paragraph might be adapted:
 
 > In the quiet that follows, I try to imagine not being able to tell illusion from reality. Not knowing if my mother or father loved me. If anyone did. If the person across the heater would notice if I died. With very little effort, my life rapidly morphs into a nightmare.
 
-This impossible, inverted place, this dream turned nightmare--is where I have spent my whole life. 
-
 If we invert the statement “There are people who want me to live” to “There is no one who wants me to live,” then we have arrived at my reality. 
 
 That other human beings would not help you if you were being attacked, abused, or if you were in severe physical distress. That if you were in a car crash you would have no one to call. That if you were hospitalized no one would come. That if you died no one would notice. That you are finally, and completely, alone.
@@ -68,7 +66,4 @@ I don't actually spend much time thinking about this pain (outside of thinkpiece
 
 The loved do not spend all of their time consciously reminding themselves that their mothers love them—it is so inherently true that it no longer warrants observation. Same with the sky. We don’t spend our days thinking, the sky is blue, we simply step outside our doors, and there it is—**blue.** As it always has been, and (we hope) always will be. 
 
-I think, if you can do the thought exercise and invert the certainty. And genuinely try to imagine what it’d be like to know, in your lizard hindbrain & bloody, beating heart, that other human beings, even those closest to you, did not care whether you survived. If you knew it the way you now know the opposite—and what would it be like to show up to work and make small talk and ride the bus anyway—if you let that particular fear play out as a baseline—I think a sense of my daily life would emerge. 
-
-
-
+I think, if you can do the thought exercise and invert the certainty. And genuinely try to imagine what it’d be like to know, in your lizard hindbrain & bloody, beating heart, that other human beings, even those closest to you, did not care whether you survived. If you knew it the way you now know the opposite—and what would it be like to show up to work and make small talk and ride the bus each day anyway—if you let that particular fear play out as a baseline—I think a sense of my daily life would emerge. And with it the sense of why I so routinely run towards suicide. 
