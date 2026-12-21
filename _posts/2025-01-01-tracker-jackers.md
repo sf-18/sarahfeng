@@ -33,9 +33,9 @@ In Mockingjay, Book 3 of the Hunger Games Trilogy, Katniss discovers that Peeta 
 
 Collins describes the form of torture below: 
 
-> ‘It’s a type of fear conditioning… [I]magine that I ask you to remember something—either with a verbal suggestion or by making you watch a tape of the event—and while that experience is refreshed, I give you a dose of tracker jacker venom. Not enough to induce a three-day blackout. Just enough to infuse the memory with fear and doubt. And that’s what your brain puts in long-term storage.’
-I start to feel sick. Prim asks the question that’s in my mind. 
-‘Is that what they’ve done to Peeta? Taken his memories of Katniss and distorted them so they’re scary?’
+> ‘It’s a type of fear conditioning… [I]magine that I ask you to remember something—either with a verbal suggestion or by making you watch a tape of the event—and while that experience is refreshed, I give you a dose of tracker jacker venom. Not enough to induce a three-day blackout. Just enough to infuse the memory with fear and doubt. And that’s what your brain puts in long-term storage.’<br>
+I start to feel sick. Prim asks the question that’s in my mind.<br> 
+‘Is that what they’ve done to Peeta? Taken his memories of Katniss and distorted them so they’re scary?’<br>
 Beetee nods. ‘So scary that he’d see her as life-threatening. That he might try to kill her. Yes, that’s our current theory.’
 
 As Katniss grapples with this new version of Peeta that seems to hate her, she becomes resentful and hostile towards him, until Haymitch tells her to reverse the scenario in her mind (i.e. “Would Peeta treat you like this if you'd been hijacked”). She ends up having something a breakthrough: 
