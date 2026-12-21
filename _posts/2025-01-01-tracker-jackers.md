@@ -4,7 +4,7 @@ title:  'Tracker Jackers'
 author: elizabeth zhiying feng
 category: writing
 medium: essay
-img: ""
+img: "/assets/posts/inversion.jpg""
 ---
 
 *Originally written for close friends sometime in 2025.*
